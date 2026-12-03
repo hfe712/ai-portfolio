@@ -1,0 +1,16 @@
+# Python clutter
+__pycache__/
+*.pyc
+
+# Virtual environment (we'll create this next)
+.venv/
+venv/
+
+# Secrets — NEVER commit these
+.env
+.streamlit/secrets.toml
+
+# Editor and OS files
+.vscode/
+.DS_Store
+Thumbs.db
