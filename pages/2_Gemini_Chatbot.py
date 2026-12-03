@@ -27,7 +27,7 @@ CONFIG = types.GenerateContentConfig(
     automatic_function_calling=types.AutomaticFunctionCallingConfig(disable=True),
 )
 
-st.title("🔎 Ask About Hunter")
+st.title("Ask About Hunter")
 st.caption(f"Function calling demo · Powered by Google Gemini ({MODEL})")
 st.markdown(
     "This assistant doesn't memorize my resume. When you ask a question, Gemini decides "

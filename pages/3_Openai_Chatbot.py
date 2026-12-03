@@ -2,8 +2,9 @@ import openai
 import streamlit as st
  
 from rag import build_index, knowledge_files, knowledge_fingerprint, retrieve
+from style import setup_page
  
-st.set_page_config(page_title="Document Q&A", page_icon="📚")
+setup_page("Document Q&A")
  
 # --- Settings ---
 CHAT_MODEL = "gpt-6-luna"  # OpenAI's most efficient model
@@ -22,7 +23,7 @@ INSTRUCTIONS = (
     "keep answers concise."
 )
  
-st.title("📚 Document Q&A")
+st.title("Document Q&A")
 st.caption(f"Retrieval-augmented generation (RAG) demo · Powered by OpenAI ({CHAT_MODEL})")
 st.markdown(
     "This assistant answers from documents I've written about myself. For each question, "
@@ -77,7 +78,7 @@ def stream_answer(client, prompt):
 def show_sources(results):
     if not results:
         return
-    with st.expander(f"📄 Sources ({len(results)})"):
+    with st.expander(f"Sources ({len(results)})"):
         for i, r in enumerate(results, start=1):
             st.markdown(f"**[{i}] {r['source']} · {r['heading']}** · similarity {r['score']:.2f}")
             st.caption(r["text"])

@@ -1,0 +1,23 @@
+# Site-wide look. Streamlit reads this automatically. Safe to commit (no secrets here).
+[theme]
+base = "light"
+ 
+# Cyan accent: buttons, focus outlines, active links in the sidebar
+primaryColor = "#00B8D4"
+ 
+# Bright, clean backgrounds
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F3FBFD"   # faint cyan tint for the sidebar and chat input
+textColor = "#14232B"
+linkColor = "#00838F"                  # deeper cyan so links stay easy to read
+ 
+# Thin light-cyan lines around inputs, expanders and the sidebar
+borderColor = "#B8EAF2"
+showWidgetBorder = true
+showSidebarBorder = true
+baseRadius = "small"                   # crisp, slightly rounded corners
+ 
+# Streamlit's "blue" (info boxes, divider="blue") becomes cyan
+blueColor = "#00B8D4"
+blueBackgroundColor = "#EAF9FC"
+blueTextColor = "#006A75"

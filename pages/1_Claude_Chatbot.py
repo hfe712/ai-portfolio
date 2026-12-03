@@ -14,7 +14,7 @@ SYSTEM_PROMPT = (
     "Keep answers short and clear unless the user asks for more detail."
 )
 
-st.title("💬 AI Chatbot")
+st.title("AI Chatbot")
 st.caption(f"Powered by Claude ({MODEL}) via the Anthropic API")
 
 
