@@ -21,7 +21,6 @@ PROFILE = {
 
 CONTACT = {
     "email": "hfe712@gmail.com",
-    "phone": "(205) 510-8245",
     "location": "Huntsville, AL",
     "github": "https://github.com/hfe712",
 }
