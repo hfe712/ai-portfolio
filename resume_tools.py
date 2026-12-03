@@ -69,7 +69,7 @@ EDUCATION = [
 ]
 
 SKILLS = {
-    "languages_and_web": ["PHP", "JavaScript", "MySQL", "SQL", "HTML", "CSS", "AJAX"],
+    "languages_and_web": ["PHP", "JavaScript", "MySQL", "SQL", "HTML", "CSS", "AJAX", "Python"],
     "apis_and_integrations": [
         "API design and development",
         "Third-party API integration (including telephony)",

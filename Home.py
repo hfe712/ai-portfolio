@@ -15,7 +15,7 @@ st.divider()
 
 st.header("Projects")
 st.info("Claude Chatbot: A simple chatbot tasked to assist on this portfolio page.")
-
+st.info("Gemini Chatbot: A chatbot that uses function based information retrieval.")
 st.divider()
 
 st.header("About this site")
