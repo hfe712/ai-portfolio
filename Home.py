@@ -14,7 +14,7 @@ st.write(
 st.divider()
 
 st.header("Projects")
-st.info("🚧 First demo coming soon: an AI chatbot.")
+st.info("Claude Chatbot: A simple chatbot tasked to assist on this portfolio page.")
 
 st.divider()
 
