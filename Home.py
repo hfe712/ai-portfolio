@@ -37,7 +37,7 @@ def home():
     st.header("About this site", divider="blue")
     st.write(
         "Built with Python and Streamlit. "
-        "Source code is on [GitHub](https://github.com/YOUR-USERNAME/ai-portfolio)."
+        "Source code is on [GitHub](https://github.com/hfe712/ai-portfolio)."
     )
 
 
